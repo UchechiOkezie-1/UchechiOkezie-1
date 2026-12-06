@@ -51,7 +51,7 @@ Connect With Me
 
 ---
 
-I am continuously learning, building, and documenting my journey in data analytics and artificial intelligence.## Hi there 👋
+I am continuously learning, building, and documenting my journey in data analytics and artificial intelligence. 
 
 <!--
 **UchechiOkezie-1/UchechiOkezie-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
